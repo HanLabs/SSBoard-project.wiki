@@ -17,7 +17,17 @@
 |Sign Out | POST | | | |회원가입|
 |Token Refresh | POST | | | |토큰 갱신|
 
-### 게시판 Board
+### 게시물 Feed
 |Name|Mothod|Path|Param|Result|Desc|
 |:---|:---|:---|:---|:---|:---|
-|Sign In | POST | | | |로그인|
+|게시물 등록 | POST | | | |게시물 등록|
+|게시물 리스트 조회 | GET | | | |게시물 리스트 조회(+페이징)|
+|게시물 상세 조회 | GET | | | |게시물 상세 조회|
+|게시글 좋아요 | POST | | | |게시물 좋아요 이벤트|
+|게시글 싫어요 | POST | | | |게시물 싫어요 이벤트|
+|게시글 신고하기 | POST | | | |게시물 신고하기 이벤트|
+
+### 게시물 댓글 Comment
+|Name|Mothod|Path|Param|Result|Desc|
+|:---|:---|:---|:---|:---|:---|
+|게시물 등록 | POST | | | |게시물 등록|
