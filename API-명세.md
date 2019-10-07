@@ -4,7 +4,7 @@
 ## API 명세
 
 ### User
-|Name|Mothod|Desc|Path|Param|Result|
+|Name|Mothod|Path|Param|Result|Desc|
 |:---|:---|:---|:---|:---|:---|
-|유저 정보 추가|*POST*|회원가입||||
-|유저 정보 수정|*PUT*|유저 정보 수정||||
+|유저 정보 추가|POST||||회원가입|
+|유저 정보 수정|PUT||||유저 정보 수정|
