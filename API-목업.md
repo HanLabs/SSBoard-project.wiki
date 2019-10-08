@@ -4,25 +4,10 @@
 ## API 명세
 
 ### 유저 User
-|Name|Mothod|Path|Param|Result|Desc|
-|:---|:---|:---|:---|:---|:---|
-|유저 정보 조회 | GET | | | |유저(나&타인) 정보 조회|
-|유저 정보 수정 | PUT | | | |유저 정보 수정|
-
-##### 유저정보 조회
-* path: `/users`
-* method: `GET`
-* query: 
-    * page
-    * size
-* result:
-    > ```json
-    >{
-    >    ...
-    >}
-    >```
-* 참고사항
-    > page, size를 입력하지 않으면 전체 유저 조회
+|Name|Mothod|Path|Desc|
+|:---|:---|:---|:---|
+|유저 정보 조회 | GET | [/users](https://github.com/HanLabs/SSBoard-project/wiki/유저-User)|유저(나&타인) 정보 조회|
+|유저 정보 수정 | PUT | |유저 정보 수정|
 
 ### 인증 Authorization
 |Name|Mothod|Path|Param|Result|Desc|
