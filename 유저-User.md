@@ -1,5 +1,3 @@
-# 유저 User
-
 ### 유저 정보 조회
 * path: `/users`
 * method: `GET`
