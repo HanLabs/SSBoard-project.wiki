@@ -6,7 +6,7 @@
 ### 유저 User
 |Name|Mothod|Path|Desc|
 |:---|:---|:---|:---|
-|유저 정보 조회 | GET | [/users](https://github.com/HanLabs/SSBoard-project/wiki/유저-User/#유저 정보-조회)|유저(나&타인) 정보 조회|
+|유저 정보 조회 | GET | [/users](https://github.com/HanLabs/SSBoard-project/wiki/유저-User#유저-정보-조회)|유저(나&타인) 정보 조회|
 |유저 정보 수정 | PUT | |유저 정보 수정|
 
 ### 인증 Authorization
