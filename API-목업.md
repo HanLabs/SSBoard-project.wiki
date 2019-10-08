@@ -9,6 +9,20 @@
 |유저 정보 조회 | GET | | | |유저(나&타인) 정보 조회|
 |유저 정보 수정 | PUT | | | |유저 정보 수정|
 
+##### 유저정보 조회
+* path: `/users`
+* method: `GET`
+* query: 
+    * page
+    * size
+* result:
+    > ```json
+    >{
+    >    ...
+    >}
+    >```
+* 참고사항
+    > page, size를 입력하지 않으면 전체 유저 조회
 
 ### 인증 Authorization
 |Name|Mothod|Path|Param|Result|Desc|
